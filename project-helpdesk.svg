@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="600" viewBox="0 0 1024 600" fill="none">
+  <defs>
+    <linearGradient id="background" x1="30" y1="30" x2="994" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#151C34"/>
+      <stop offset="1" stop-color="#21183C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="600" rx="28" fill="url(#background)"/>
+  <rect x="28" y="28" width="968" height="544" rx="22" fill="#0B1020" stroke="#51457A" stroke-width="2"/>
+  <path d="M50 28h924a22 22 0 0 1 22 22v52H28V50a22 22 0 0 1 22-22Z" fill="#171D32"/>
+  <circle cx="60" cy="65" r="8" fill="#FF7A90"/>
+  <circle cx="88" cy="65" r="8" fill="#F6C177"/>
+  <circle cx="116" cy="65" r="8" fill="#85D3A3"/>
+  <text x="512" y="73" fill="#BAC2D6" font-family="Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle">HELPDESK PRO · PAINEL DE CHAMADOS</text>
+
+  <rect x="60" y="126" width="904" height="76" rx="14" fill="#101729" stroke="#303952" stroke-width="2"/>
+  <text x="88" y="158" fill="#B69CFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">ORGANIZAÇÃO</text>
+  <text x="88" y="184" fill="#F1F3FB" font-family="Segoe UI, Arial, sans-serif" font-size="22">Visão geral dos chamados</text>
+  <rect x="778" y="148" width="158" height="34" rx="9" fill="#4733A5"/>
+  <text x="857" y="171" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">ABRIR CHAMADO</text>
+
+  <rect x="60" y="226" width="282" height="300" rx="16" fill="#101729" stroke="#8C6D28" stroke-width="2"/>
+  <rect x="60" y="226" width="282" height="54" rx="16" fill="#302816"/>
+  <text x="84" y="260" fill="#F6C177" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">PENDENTES</text>
+  <rect x="82" y="300" width="238" height="94" rx="12" fill="#171F33" stroke="#303952"/>
+  <text x="100" y="331" fill="#F1F3FB" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Acesso ao sistema</text>
+  <text x="100" y="360" fill="#BAC2D6" font-family="Segoe UI, Arial, sans-serif" font-size="14">Prioridade: normal</text>
+  <rect x="82" y="410" width="238" height="88" rx="12" fill="#171F33" stroke="#303952"/>
+  <text x="100" y="443" fill="#F1F3FB" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Impressora do setor</text>
+  <text x="100" y="472" fill="#BAC2D6" font-family="Segoe UI, Arial, sans-serif" font-size="14">Aguardando atendimento</text>
+
+  <rect x="371" y="226" width="282" height="300" rx="16" fill="#101729" stroke="#435A9A" stroke-width="2"/>
+  <rect x="371" y="226" width="282" height="54" rx="16" fill="#1B2745"/>
+  <text x="395" y="260" fill="#91B6FF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">EM ANDAMENTO</text>
+  <rect x="393" y="300" width="238" height="94" rx="12" fill="#171F33" stroke="#303952"/>
+  <text x="411" y="331" fill="#F1F3FB" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Configuração de e-mail</text>
+  <text x="411" y="360" fill="#BAC2D6" font-family="Segoe UI, Arial, sans-serif" font-size="14">Atendente: equipe de TI</text>
+  <rect x="393" y="410" width="238" height="88" rx="12" fill="#171F33" stroke="#303952"/>
+  <text x="411" y="443" fill="#F1F3FB" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Atualização de acesso</text>
+  <text x="411" y="472" fill="#BAC2D6" font-family="Segoe UI, Arial, sans-serif" font-size="14">Em análise</text>
+
+  <rect x="682" y="226" width="282" height="300" rx="16" fill="#101729" stroke="#3B7957" stroke-width="2"/>
+  <rect x="682" y="226" width="282" height="54" rx="16" fill="#192E25"/>
+  <text x="706" y="260" fill="#85D3A3" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">CONCLUÍDOS</text>
+  <rect x="704" y="300" width="238" height="94" rx="12" fill="#171F33" stroke="#303952"/>
+  <text x="722" y="331" fill="#F1F3FB" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Acesso restaurado</text>
+  <text x="722" y="360" fill="#85D3A3" font-family="Segoe UI, Arial, sans-serif" font-size="14">Resolvido pela equipe</text>
+  <rect x="704" y="410" width="238" height="88" rx="12" fill="#171F33" stroke="#303952"/>
+  <text x="722" y="443" fill="#F1F3FB" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">Chamado finalizado</text>
+  <text x="722" y="472" fill="#85D3A3" font-family="Segoe UI, Arial, sans-serif" font-size="14">Conclusão confirmada</text>
+</svg>
